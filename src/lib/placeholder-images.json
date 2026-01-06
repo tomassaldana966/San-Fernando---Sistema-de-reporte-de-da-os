@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "alumbrado",
+      "description": "A street light at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1543518360-68b9612a7c8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlZXQlMjBsaWdodHxlbnwwfHx8fDE3Njc2NzkxMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street light"
+    },
+    {
+      "id": "vialidad",
+      "description": "A cracked asphalt road.",
+      "imageUrl": "https://images.unsplash.com/photo-1633889837905-ad10c395edc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhc3BoYWx0JTIwcm9hZHxlbnwwfHx8fDE3Njc3MTE4ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "asphalt road"
+    },
+    {
+      "id": "aseo",
+      "description": "Garbage bags piled up on a street corner.",
+      "imageUrl": "https://images.unsplash.com/photo-1617168069816-ab181c5a2ec1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnYXJiYWdlJTIwYmFnc3xlbnwwfHx8fDE3Njc3MTE4ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garbage bags"
+    },
+    {
+      "id": "otro",
+      "description": "A generic city street view.",
+      "imageUrl": "https://images.unsplash.com/photo-1466500419182-8602dc906b51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5JTIwc3RyZWV0fGVufDB8fHx8MTc2NzY3NzA3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city street"
+    }
+  ]
 }
